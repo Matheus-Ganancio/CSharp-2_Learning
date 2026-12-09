@@ -1,54 +1,97 @@
-# Build results
+# ==========================================
+# Compilação e Artefatos Nativos
+# ==========================================
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+*.a
+*.lib
+*.dylib
+*.out
+*.app
+
+# ==========================================
+# Pastas de Build
+# ==========================================
 [Dd]ebug/
 [Rr]elease/
 x64/
 x86/
+[Bb]uild/
 [Bb]in/
 [Oo]bj/
+out/
 
+# ==========================================
+# Sistemas de Build (CMake e Ninja)
+# ==========================================
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+.ninja_deps
+.ninja_log
+build.ninja
+
+# ==========================================
+# Gerenciadores de Pacotes (vcpkg / Conan)
+# ==========================================
+vcpkg_installed/
+conanbuildinfo.*
+conaninfo.txt
+graph_info.json
+
+# ==========================================
 # Visual Studio
+# ==========================================
 .vs/
 *.user
 *.suo
 *.userosscache
 *.sln.docstates
 
-# Rider / JetBrains
+# ==========================================
+# CLion / Rider / JetBrains
+# ==========================================
 .idea/
+cmake-build-*/
 
+# ==========================================
 # VS Code
+# ==========================================
 .vscode/
 
-# NuGet
-packages/
-*.nupkg
-*.snupkg
-
+# ==========================================
 # Logs
+# ==========================================
 *.log
 
-# OS files
+# ==========================================
+# Arquivos do Sistema Operacional
+# ==========================================
 .DS_Store
 Thumbs.db
 
-# Test results
-[Tt]est[Rr]esult*/
-[Bb]enchmarkDotNet.Artifacts/
-
-# Generated files
+# ==========================================
+# Arquivos Gerados, Temporários e Cache
+# ==========================================
 *.cache
 *.tmp
 *.temp
 
-# Publish output
-publish/
-
-# Local database files
-*.mdf
-*.ldf
-*.db
-
-# Coverage
+# ==========================================
+# Cobertura de Testes (Coverage)
+# ==========================================
 coverage/
 *.coverage
-*.coveragexml+
+*.gcda
+*.gcno
